@@ -5,8 +5,8 @@
 
 #define x_cam_uint                   16.2
 #define y_cam_uint                   15.8
-#define x_enc_uint					 20
-#define y_enc_uint					 20
+#define x_enc_uint					 					20
+#define y_enc_uint					 					20
 #define END_ROTATION_SPEED_LIMIT     45.0f
 #define END_ROTATION_ANGLE           360.0f
 
@@ -186,7 +186,7 @@ static void Init(void){
     // 初始化PIT定时器
     pit_ms_init(PIT_CH, 5);     // CH0: 5ms
     pit_ms_init(PIT_CH1, 10);   // CH1: 10ms
-	tft180_clear();
+		tft180_clear();
 }
 
 /**
